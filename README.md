@@ -1,2 +1,2 @@
 # ai-engineer-journey
-This repo is my path towards AI Engineer
+This repo is my learning path towards AI Engineer
